@@ -1,4 +1,4 @@
-# pydataviz-cleaner
+# pydataviz_cleaner
 
 A lightweight Python package to clean messy data for visualization and analysis.
 

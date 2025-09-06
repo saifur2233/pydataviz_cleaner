@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
-Name: pydataviz-cleaner
-Version: 0.0.1
+Name: pydataviz_cleaner
+Version: 0.0.3
 Summary: A lightweight Python package to clean messy data for visualization.
 Author-email: Saifur Rahman <saifurnstuiit223344@gmail.com>
 License: MIT
@@ -10,7 +10,7 @@ License-File: LICENSE
 Requires-Dist: pandas
 Dynamic: license-file
 
-# pydataviz-cleaner
+# pydataviz_cleaner
 
 A lightweight Python package to clean messy data for visualization and analysis.
 

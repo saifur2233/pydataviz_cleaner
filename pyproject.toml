@@ -1,6 +1,6 @@
 [project]
-name = "pydataviz-cleaner"
-version = "0.0.1"
+name = "pydataviz_cleaner"
+version = "0.0.3"
 description = "A lightweight Python package to clean messy data for visualization."
 readme = "README.md"
 authors = [{ name="Saifur Rahman", email="saifurnstuiit223344@gmail.com" }]
